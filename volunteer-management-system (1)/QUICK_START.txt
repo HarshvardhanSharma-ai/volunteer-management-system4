@@ -1,0 +1,146 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║              🎉 VOLUNTEERHUB - QUICK START GUIDE 🎉                  ║
+║                                                                      ║
+║              One-Command Setup - No Coding Required!                 ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+
+📦 STEP 1: INSTALL DOCKER (ONE TIME ONLY)
+════════════════════════════════════════════════════════════════════════
+
+   Windows/Mac: Download Docker Desktop
+   👉 https://www.docker.com/products/docker-desktop
+   
+   Linux: Follow Docker installation guide
+   👉 https://docs.docker.com/engine/install/
+
+
+🚀 STEP 2: RUN THE APPLICATION
+════════════════════════════════════════════════════════════════════════
+
+   Windows Users:
+   ─────────────
+   1. Extract the zip file
+   2. Double-click: setup.bat
+   3. Wait 1-2 minutes for setup to complete
+   
+   Mac/Linux Users:
+   ────────────────
+   1. Extract the zip file
+   2. Open Terminal in the project folder
+   3. Run: chmod +x setup.sh && ./setup.sh
+
+
+🌐 STEP 3: OPEN YOUR BROWSER
+════════════════════════════════════════════════════════════════════════
+
+   Open: http://localhost:3000
+   
+   ✅ The application is now running!
+
+
+👤 STEP 4: CREATE YOUR FIRST ACCOUNT
+════════════════════════════════════════════════════════════════════════
+
+   For Admin (Full Access):
+   ────────────────────────
+   1. Click "Register" tab
+   2. Enter any email & password
+   3. Select "Admin" role
+   4. Click "Create Account"
+   
+   For Volunteer (User Access):
+   ────────────────────────────
+   1. Click "Register" tab
+   2. Enter different email & password
+   3. Select "Volunteer" role
+   4. Click "Create Account"
+
+
+🎯 WHAT YOU CAN DO
+════════════════════════════════════════════════════════════════════════
+
+   As Admin:
+   ─────────
+   ✓ Create and manage projects
+   ✓ View all volunteer profiles
+   ✓ Approve/reject volunteer hours
+   ✓ Send announcements to all volunteers
+   ✓ View analytics and reports
+   
+   As Volunteer:
+   ─────────────
+   ✓ Update your profile (skills, availability)
+   ✓ View assigned projects
+   ✓ Log your volunteer hours
+   ✓ View messages from admins
+   ✓ Track hour approval status
+
+
+⚙️ MANAGING THE APPLICATION
+════════════════════════════════════════════════════════════════════════
+
+   To Stop:
+   ────────
+   Open Terminal/Command Prompt and run:
+   docker-compose down
+   
+   To Restart:
+   ───────────
+   Double-click setup.bat (Windows) or run ./setup.sh (Mac/Linux)
+   
+   To View Logs:
+   ─────────────
+   docker-compose logs -f
+
+
+🔧 TROUBLESHOOTING
+════════════════════════════════════════════════════════════════════════
+
+   Problem: Docker not found
+   Solution: Install Docker Desktop first
+   
+   Problem: Port already in use
+   Solution: Stop other apps using ports 3000, 8001, or 27017
+   
+   Problem: Application won't start
+   Solution: Restart Docker Desktop and try again
+   
+   Problem: Can't connect to backend
+   Solution: Wait 2 minutes for all services to fully start
+
+
+📚 MORE INFORMATION
+════════════════════════════════════════════════════════════════════════
+
+   Full Setup Guide:    SETUP_GUIDE.md
+   Technical Details:   PROJECT_README.md
+   
+   API Documentation:   http://localhost:8001/docs
+   Backend Server:      http://localhost:8001
+   Frontend App:        http://localhost:3000
+
+
+💡 TIPS
+════════════════════════════════════════════════════════════════════════
+
+   ⭐ All data is saved automatically in the database
+   ⭐ You can create multiple admin and volunteer accounts
+   ⭐ Use different browsers for testing admin and volunteer views
+   ⭐ The forgot password feature logs reset links to console
+   ⭐ Check docker-compose logs if something isn't working
+
+
+🎊 THAT'S IT! YOU'RE READY TO GO!
+════════════════════════════════════════════════════════════════════════
+
+   No coding, no complex setup, just run and use!
+   
+   Happy volunteering! 🙌
+
+
+═══════════════════════════════════════════════════════════════════════
+                    Made with ❤️ for Non-Profits
+═══════════════════════════════════════════════════════════════════════
